@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #2794a3;
+    color: rgb(151, 50, 109);
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #555;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(63, 37, 134);
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th {
+    background: #333;
+    color: white;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+}
+
+button {
+    background: rgb(177, 75, 114);
+    color: white;
+}@media (max-width: 600px) {
+
+    nav a {
+        display: block;   
+        margin: 5px;
+    }
+
+}
